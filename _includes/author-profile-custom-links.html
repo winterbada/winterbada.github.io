@@ -4,7 +4,7 @@
     {% assign categories_list = site.categories | sort %}
     {% for category in categories_list %}
       <li style="margin-bottom: 4px; font-size: 0.85em;">
-        <a href="{{ '/categories/#' | append: category[0] | slugify | relative_url }}" style="text-decoration: none;">
+        <a href="{{ '/categories/' | append: category[0] | slugify | relative_url }}" style="text-decoration: none;">
           {{ category[0] }} ({{ category[1].size }})
         </a>
       </li>
