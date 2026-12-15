@@ -10,10 +10,12 @@ main:
 docs:
   - title: "List"
     children:
-      - title: "Category"
-        url: /categories/
-      - title: "tags"
-        url: /tags/
+      - title: "리눅스"
+        url: /categories/#linux
+      - title: "파이썬"
+        url: /categories/#python
+      - title: "vue.js"
+        url: /categories/#vue
       - title: "Search"
         url: /search/
   #- title: "Guide"
